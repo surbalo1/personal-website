@@ -1,4 +1,4 @@
-# Rafael Gonzalez - Personal Website
+# Personal Website
 
 A modern, problem-driven personal engineering website built with Next.js.
 
@@ -33,16 +33,16 @@ Visit [http://localhost:3000](http://localhost:3000) to view the site.
 
 3. **Deploy**:
    ```bash
-   cd /Users/surbalo1/Downloads/website
+   cd personal-website
    vercel
    ```
 
 4. **Follow the prompts**:
    - Link to your Vercel account
-   - Choose project name (e.g., `rafael-gonzalez`)
+   - Choose project name (e.g., `personal-website`)
    - Accept default settings
 
-5. **Get your public URL**: `https://rafael-gonzalez.vercel.app` (or similar)
+5. **Get your public URL**: `https://<project-name>.vercel.app`
 
 ### Option 2: GitHub Pages (Free, Static)
 
@@ -50,7 +50,7 @@ Visit [http://localhost:3000](http://localhost:3000) to view the site.
 
 2. **Push the code**:
    ```bash
-   git remote add origin https://github.com/surbalo1/website.git
+   git remote add origin https://github.com/<user>/personal-website.git
    git branch -M main
    git push -u origin main
    ```
@@ -59,7 +59,7 @@ Visit [http://localhost:3000](http://localhost:3000) to view the site.
    ```ts
    const nextConfig = {
      output: 'export',
-     basePath: '/website', // your repo name
+     basePath: '/personal-website', // your repo name
    };
    export default nextConfig;
    ```
@@ -83,7 +83,7 @@ Visit [http://localhost:3000](http://localhost:3000) to view the site.
 ## Project Structure
 
 ```
-website/
+personal-website/
 ├── app/
 │   ├── layout.tsx      # Root layout with SEO metadata
 │   ├── page.tsx         # Main page composing all sections
@@ -103,7 +103,7 @@ website/
 ├── data/
 │   └── content.ts       # All website content (easy updates)
 └── public/
-    └── Rafael-Gonzalez-Resume.pdf
+    └── <resume>.pdf
 ```
 
 ## Updating Content
@@ -129,7 +129,7 @@ The contact form uses [Formspree](https://formspree.io). To use your own:
 
 ## Technologies
 
-- **Framework**: Next.js 14 (App Router)
+- **Framework**: Next.js 16 (App Router)
 - **Language**: TypeScript
 - **Styling**: Vanilla CSS with CSS Variables
 - **Font**: Inter (Google Fonts)
